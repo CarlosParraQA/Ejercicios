@@ -13,6 +13,8 @@ obtenerBotonTexto5_2 = () => cy.get('div[id="t1"] div h1').click() // Forma de C
 obtenerBotonTexto6 = () => cy.get('p[id="t1"]').contains('hola').click(); // Especifico por el texto que contiene el elemento
 obtenerBotonTexto7 = () => cy.xpath('//*[@id="__next"]/div[2]/div/nav/ul/li[3]/a').click(); // Usando XPath
 
+obtenerbotoncerrar = () => cy.get('svg[data-name="Layer 1"]');
+obtenerH2 = () => cy.get('div[data-id="13c46cd"] h2[class="elementor-heading-title elementor-size-default"]');
 }
 
 export default new aliviaElementos();
